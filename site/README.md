@@ -1,6 +1,6 @@
 # site/: the sources behind ovillo.sophia-labs.com
 
-[ovillo.sophia-labs.com](https://ovillo.sophia-labs.com) is a Sophia app: Shrubbery's `apps/ovillo` ([sophia-labs/shrubbery](https://github.com/sophia-labs/shrubbery)) reading a small graph served by a public-mode gardend. This directory holds the parts that live in this repository:
+[ovillo.sophia-labs.com](https://ovillo.sophia-labs.com) is a Sophia app: Shrubbery's `apps/ovillo` ([sophia-labs/shrubbery](https://github.com/sophia-labs/shrubbery)) reading a small graph from a static N-Triples file. Since December 2026 it is hosted on Cloudflare as static files; before that a public-mode gardend served the graph. This directory holds the parts that live in this repository:
 
 | dir | what |
 |---|---|
