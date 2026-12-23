@@ -48,7 +48,7 @@ The tract and the browser bench need the `wasm32-unknown-unknown` target. Scores
 
 ## Watch / listen
 
-[ovillo.sophia-labs.com](https://ovillo.sophia-labs.com) is a Sophia app: playlists of pieces played by these Worlds, each with its score, its receipt and where the energy went, the bench and the vocal tract running in the browser, and a score page that renders on the steel-string World in the browser ([`mus-rs/crates/mus-wasm`](mus-rs/crates/mus-wasm)). Agents can read the same data from its read-only graph (`/llms.txt` says how). The site's sources in this repository are under [`site/`](site/README.md); the release video's tools and provenance are under [`video/`](video/README.md).
+[ovillo.sophia-labs.com](https://ovillo.sophia-labs.com) is a Sophia app: playlists of pieces played by these Worlds, each with its score, its receipt and where the energy went, the bench and the vocal tract running in the browser, and a score page that renders on the steel-string World in the browser ([`mus-rs/crates/mus-wasm`](mus-rs/crates/mus-wasm)). Agents can download the same data as one N-Triples file ([`/graph/ovillo.nt`](https://ovillo.sophia-labs.com/graph/ovillo.nt); `/llms.txt` describes the rest). The site's sources in this repository are under [`site/`](site/README.md); the release video's tools and provenance are under [`video/`](video/README.md).
 
 ## Receipts
 
